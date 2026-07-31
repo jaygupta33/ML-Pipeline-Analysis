@@ -1,52 +1,126 @@
-NUM_WORKERS = 0
-PIN_MEMORY = True
-EPOCHS = 2
-
+#Batch_Size 32
 Epoch 1/2
+Batch 000/1563 | CPU Fetch: 0.2873s | H2D Transfer: 0.67ms | GPU Compute: 52.61ms
+Batch 050/1563 | CPU Fetch: 0.0667s | H2D Transfer: 0.68ms | GPU Compute: 21.99ms
+Batch 100/1563 | CPU Fetch: 0.0003s | H2D Transfer: 0.60ms | GPU Compute: 17.62ms
+Batch 150/1563 | CPU Fetch: 0.0423s | H2D Transfer: 0.64ms | GPU Compute: 19.03ms
+Batch 200/1563 | CPU Fetch: 0.0004s | H2D Transfer: 0.62ms | GPU Compute: 17.98ms
+Batch 250/1563 | CPU Fetch: 0.0501s | H2D Transfer: 0.60ms | GPU Compute: 17.51ms
+Batch 300/1563 | CPU Fetch: 0.0002s | H2D Transfer: 0.60ms | GPU Compute: 17.58ms
+Batch 350/1563 | CPU Fetch: 0.0452s | H2D Transfer: 0.60ms | GPU Compute: 17.91ms
+Batch 400/1563 | CPU Fetch: 0.0005s | H2D Transfer: 0.61ms | GPU Compute: 18.15ms
+Batch 450/1563 | CPU Fetch: 0.0002s | H2D Transfer: 0.58ms | GPU Compute: 21.92ms
+Batch 500/1563 | CPU Fetch: 0.0003s | H2D Transfer: 0.60ms | GPU Compute: 18.81ms
+Batch 550/1563 | CPU Fetch: 0.0109s | H2D Transfer: 0.60ms | GPU Compute: 18.63ms
+Batch 600/1563 | CPU Fetch: 0.0030s | H2D Transfer: 0.62ms | GPU Compute: 21.69ms
+Batch 650/1563 | CPU Fetch: 0.0023s | H2D Transfer: 0.60ms | GPU Compute: 19.46ms
+Batch 700/1563 | CPU Fetch: 0.0023s | H2D Transfer: 0.59ms | GPU Compute: 17.73ms
+Batch 750/1563 | CPU Fetch: 0.0028s | H2D Transfer: 0.59ms | GPU Compute: 17.67ms
+Batch 800/1563 | CPU Fetch: 0.0557s | H2D Transfer: 0.60ms | GPU Compute: 17.50ms
+Batch 850/1563 | CPU Fetch: 0.0003s | H2D Transfer: 0.60ms | GPU Compute: 18.31ms
+Batch 900/1563 | CPU Fetch: 0.0004s | H2D Transfer: 0.59ms | GPU Compute: 17.63ms
+Batch 950/1563 | CPU Fetch: 0.0026s | H2D Transfer: 0.61ms | GPU Compute: 17.60ms
+Batch 1000/1563 | CPU Fetch: 0.0003s | H2D Transfer: 0.57ms | GPU Compute: 17.65ms
+Batch 1050/1563 | CPU Fetch: 0.0050s | H2D Transfer: 0.62ms | GPU Compute: 18.17ms
+Batch 1100/1563 | CPU Fetch: 0.0003s | H2D Transfer: 0.61ms | GPU Compute: 18.35ms
+Batch 1150/1563 | CPU Fetch: 0.0003s | H2D Transfer: 0.58ms | GPU Compute: 18.20ms
+Batch 1200/1563 | CPU Fetch: 0.0002s | H2D Transfer: 0.59ms | GPU Compute: 17.55ms
+Batch 1250/1563 | CPU Fetch: 0.0356s | H2D Transfer: 0.66ms | GPU Compute: 17.52ms
+Batch 1300/1563 | CPU Fetch: 0.0003s | H2D Transfer: 0.57ms | GPU Compute: 17.79ms
+Batch 1350/1563 | CPU Fetch: 0.0002s | H2D Transfer: 0.57ms | GPU Compute: 17.65ms
+Batch 1400/1563 | CPU Fetch: 0.0153s | H2D Transfer: 0.59ms | GPU Compute: 17.72ms
+Batch 1450/1563 | CPU Fetch: 0.0002s | H2D Transfer: 0.61ms | GPU Compute: 17.57ms
+Batch 1500/1563 | CPU Fetch: 0.0003s | H2D Transfer: 0.59ms | GPU Compute: 17.60ms
+Batch 1550/1563 | CPU Fetch: 0.0034s | H2D Transfer: 0.60ms | GPU Compute: 17.99ms
 
-Batch 0:Data 0.0001s | Compute 0.2784s | Total 0.2785s
-Batch 100:Data 0.0001s | Compute 0.0011s | Total 0.0012s
-Batch 200:Data 0.0001s | Compute 0.0010s | Total 0.0011s
-Batch 300:Data 0.0001s | Compute 0.0011s | Total 0.0012s
-Batch 400:Data 0.0001s | Compute 0.0011s | Total 0.0012s
-Batch 500:Data 0.0001s | Compute 0.0012s | Total 0.0013s
-Batch 600:Data 0.0001s | Compute 0.0013s | Total 0.0014s
-Batch 700:Data 0.0001s | Compute 0.0011s | Total 0.0012s
-Batch 800:Data 0.0001s | Compute 0.0012s | Total 0.0013s
-Batch 900:Data 0.0001s | Compute 0.0011s | Total 0.0012s
-Batch 1000:Data 0.0001s | Compute 0.0012s | Total 0.0013s
-Batch 1100:Data 0.0001s | Compute 0.0011s | Total 0.0012s
-Batch 1200:Data 0.0001s | Compute 0.0011s | Total 0.0012s
-Batch 1300:Data 0.0001s | Compute 0.0012s | Total 0.0013s
-Batch 1400:Data 0.0001s | Compute 0.0012s | Total 0.0013s
-Batch 1500:Data 0.0001s | Compute 0.0011s | Total 0.0012s
-
-Epoch Summary
-
-Avg Data Time    : 0.0001s
-Avg Compute Time: 0.0013s
-Avg Total Time  : 0.0014s
+--- Epoch 1 Summary ---
+Avg CPU Fetch Time:    0.0141s
+Avg H2D Transfer Time: 0.62ms
+Avg GPU Compute Time:  18.10ms
 
 Epoch 2/2
+Batch 000/1563 | CPU Fetch: 0.1554s | H2D Transfer: 0.61ms | GPU Compute: 17.42ms
+Batch 050/1563 | CPU Fetch: 0.0003s | H2D Transfer: 0.59ms | GPU Compute: 17.59ms
+Batch 100/1563 | CPU Fetch: 0.0619s | H2D Transfer: 0.60ms | GPU Compute: 17.45ms
+Batch 150/1563 | CPU Fetch: 0.0002s | H2D Transfer: 0.58ms | GPU Compute: 17.70ms
+Batch 200/1563 | CPU Fetch: 0.0509s | H2D Transfer: 0.59ms | GPU Compute: 17.47ms
+Batch 250/1563 | CPU Fetch: 0.0244s | H2D Transfer: 0.58ms | GPU Compute: 17.65ms
+Batch 300/1563 | CPU Fetch: 0.0004s | H2D Transfer: 0.60ms | GPU Compute: 21.77ms
+Batch 350/1563 | CPU Fetch: 0.0003s | H2D Transfer: 0.57ms | GPU Compute: 18.09ms
+Batch 400/1563 | CPU Fetch: 0.0034s | H2D Transfer: 0.59ms | GPU Compute: 17.57ms
+Batch 450/1563 | CPU Fetch: 0.0498s | H2D Transfer: 0.61ms | GPU Compute: 17.53ms
+Batch 500/1563 | CPU Fetch: 0.0003s | H2D Transfer: 0.59ms | GPU Compute: 17.60ms
+Batch 550/1563 | CPU Fetch: 0.0018s | H2D Transfer: 0.59ms | GPU Compute: 17.79ms
+Batch 600/1563 | CPU Fetch: 0.0102s | H2D Transfer: 0.58ms | GPU Compute: 17.64ms
+Batch 650/1563 | CPU Fetch: 0.0003s | H2D Transfer: 0.61ms | GPU Compute: 17.86ms
+Batch 700/1563 | CPU Fetch: 0.0024s | H2D Transfer: 0.59ms | GPU Compute: 17.52ms
+Batch 750/1563 | CPU Fetch: 0.0073s | H2D Transfer: 0.61ms | GPU Compute: 17.60ms
+Batch 800/1563 | CPU Fetch: 0.0264s | H2D Transfer: 0.58ms | GPU Compute: 22.12ms
+Batch 850/1563 | CPU Fetch: 0.0007s | H2D Transfer: 0.59ms | GPU Compute: 17.68ms
+Batch 900/1563 | CPU Fetch: 0.0273s | H2D Transfer: 0.59ms | GPU Compute: 17.68ms
+Batch 950/1563 | CPU Fetch: 0.0004s | H2D Transfer: 0.58ms | GPU Compute: 18.02ms
+Batch 1000/1563 | CPU Fetch: 0.0242s | H2D Transfer: 0.64ms | GPU Compute: 21.05ms
+Batch 1050/1563 | CPU Fetch: 0.0003s | H2D Transfer: 0.58ms | GPU Compute: 17.65ms
+Batch 1100/1563 | CPU Fetch: 0.0003s | H2D Transfer: 0.57ms | GPU Compute: 17.68ms
+Batch 1150/1563 | CPU Fetch: 0.0004s | H2D Transfer: 0.60ms | GPU Compute: 17.95ms
+Batch 1200/1563 | CPU Fetch: 0.0002s | H2D Transfer: 0.57ms | GPU Compute: 20.74ms
+Batch 1250/1563 | CPU Fetch: 0.0047s | H2D Transfer: 0.59ms | GPU Compute: 18.02ms
+Batch 1300/1563 | CPU Fetch: 0.0964s | H2D Transfer: 0.60ms | GPU Compute: 17.47ms
+Batch 1350/1563 | CPU Fetch: 0.0004s | H2D Transfer: 0.60ms | GPU Compute: 17.64ms
+Batch 1400/1563 | CPU Fetch: 0.0003s | H2D Transfer: 0.58ms | GPU Compute: 18.25ms
+Batch 1450/1563 | CPU Fetch: 0.0750s | H2D Transfer: 0.62ms | GPU Compute: 17.45ms
+Batch 1500/1563 | CPU Fetch: 0.0021s | H2D Transfer: 0.57ms | GPU Compute: 17.79ms
+Batch 1550/1563 | CPU Fetch: 0.0617s | H2D Transfer: 0.58ms | GPU Compute: 17.49ms
 
-Batch 0:Data 0.0001s | Compute 0.0016s | Total 0.0017s
-Batch 100:Data 0.0001s | Compute 0.0011s | Total 0.0012s
-Batch 200:Data 0.0001s | Compute 0.0011s | Total 0.0012s
-Batch 300:Data 0.0001s | Compute 0.0011s | Total 0.0012s
-Batch 400:Data 0.0001s | Compute 0.0012s | Total 0.0013s
-Batch 500:Data 0.0001s | Compute 0.0012s | Total 0.0013s
-Batch 600:Data 0.0001s | Compute 0.0011s | Total 0.0012s
-Batch 700:Data 0.0001s | Compute 0.0012s | Total 0.0013s
-Batch 800:Data 0.0001s | Compute 0.0011s | Total 0.0012s
-Batch 900:Data 0.0001s | Compute 0.0011s | Total 0.0012s
-Batch 1000:Data 0.0001s | Compute 0.0011s | Total 0.0012s
-Batch 1100:Data 0.0001s | Compute 0.0014s | Total 0.0015s
-Batch 1200:Data 0.0001s | Compute 0.0012s | Total 0.0013s
-Batch 1300:Data 0.0001s | Compute 0.0011s | Total 0.0012s
-Batch 1400:Data 0.0001s | Compute 0.0012s | Total 0.0013s
-Batch 1500:Data 0.0001s | Compute 0.0012s | Total 0.0013s
-Epoch Summary
+--- Epoch 2 Summary ---
+Avg CPU Fetch Time:    0.0136s
+Avg H2D Transfer Time: 0.62ms
+Avg GPU Compute Time:  17.95ms
 
-Avg Data Time    : 0.0001s
-Avg Compute Time: 0.0012s
-Avg Total Time  : 0.0013s
+
+#Batch_Size 64
+Epoch 1/2
+Batch 000/782 | CPU Fetch: 0.6530s | H2D Transfer: 1.49ms | GPU Compute: 1057.68ms
+Batch 050/782 | CPU Fetch: 0.0002s | H2D Transfer: 1.09ms | GPU Compute: 29.22ms
+Batch 100/782 | CPU Fetch: 0.0004s | H2D Transfer: 1.10ms | GPU Compute: 29.60ms
+Batch 150/782 | CPU Fetch: 0.0002s | H2D Transfer: 1.08ms | GPU Compute: 29.25ms
+Batch 200/782 | CPU Fetch: 0.1085s | H2D Transfer: 1.12ms | GPU Compute: 28.92ms
+Batch 250/782 | CPU Fetch: 0.0025s | H2D Transfer: 1.09ms | GPU Compute: 29.20ms
+Batch 300/782 | CPU Fetch: 0.0307s | H2D Transfer: 1.09ms | GPU Compute: 28.98ms
+Batch 350/782 | CPU Fetch: 0.0004s | H2D Transfer: 1.10ms | GPU Compute: 29.45ms
+Batch 400/782 | CPU Fetch: 0.0657s | H2D Transfer: 1.11ms | GPU Compute: 28.98ms
+Batch 450/782 | CPU Fetch: 0.0004s | H2D Transfer: 1.09ms | GPU Compute: 29.44ms
+Batch 500/782 | CPU Fetch: 0.0003s | H2D Transfer: 1.08ms | GPU Compute: 29.92ms
+Batch 550/782 | CPU Fetch: 0.0003s | H2D Transfer: 1.10ms | GPU Compute: 29.73ms
+Batch 600/782 | CPU Fetch: 0.0025s | H2D Transfer: 1.10ms | GPU Compute: 29.84ms
+Batch 650/782 | CPU Fetch: 0.0035s | H2D Transfer: 1.09ms | GPU Compute: 30.23ms
+Batch 700/782 | CPU Fetch: 0.0982s | H2D Transfer: 1.09ms | GPU Compute: 28.93ms
+Batch 750/782 | CPU Fetch: 0.0004s | H2D Transfer: 1.10ms | GPU Compute: 29.90ms
+
+--- Epoch 1 Summary ---
+Avg CPU Fetch Time:    0.0322s
+Avg H2D Transfer Time: 1.13ms
+Avg GPU Compute Time:  30.79ms
+
+Epoch 2/2
+Batch 000/782 | CPU Fetch: 0.2380s | H2D Transfer: 1.11ms | GPU Compute: 28.89ms
+Batch 050/782 | CPU Fetch: 0.0923s | H2D Transfer: 1.09ms | GPU Compute: 29.23ms
+Batch 100/782 | CPU Fetch: 0.0032s | H2D Transfer: 1.10ms | GPU Compute: 29.71ms
+Batch 150/782 | CPU Fetch: 0.0046s | H2D Transfer: 1.09ms | GPU Compute: 30.64ms
+Batch 200/782 | CPU Fetch: 0.0003s | H2D Transfer: 1.07ms | GPU Compute: 30.37ms
+Batch 250/782 | CPU Fetch: 0.0846s | H2D Transfer: 1.13ms | GPU Compute: 30.65ms
+Batch 300/782 | CPU Fetch: 0.0030s | H2D Transfer: 1.09ms | GPU Compute: 30.20ms
+Batch 350/782 | CPU Fetch: 0.0201s | H2D Transfer: 1.11ms | GPU Compute: 29.11ms
+Batch 400/782 | CPU Fetch: 0.0004s | H2D Transfer: 1.08ms | GPU Compute: 31.09ms
+Batch 450/782 | CPU Fetch: 0.1440s | H2D Transfer: 1.10ms | GPU Compute: 29.06ms
+Batch 500/782 | CPU Fetch: 0.0003s | H2D Transfer: 1.08ms | GPU Compute: 31.03ms
+Batch 550/782 | CPU Fetch: 0.0003s | H2D Transfer: 1.09ms | GPU Compute: 30.89ms
+Batch 600/782 | CPU Fetch: 0.0005s | H2D Transfer: 1.08ms | GPU Compute: 29.69ms
+Batch 650/782 | CPU Fetch: 0.0003s | H2D Transfer: 1.08ms | GPU Compute: 31.16ms
+Batch 700/782 | CPU Fetch: 0.0981s | H2D Transfer: 1.20ms | GPU Compute: 29.40ms
+Batch 750/782 | CPU Fetch: 0.0003s | H2D Transfer: 1.09ms | GPU Compute: 31.16ms
+
+--- Epoch 2 Summary ---
+Avg CPU Fetch Time:    0.0318s
+Avg H2D Transfer Time: 1.11ms
+Avg GPU Compute Time:  29.86ms

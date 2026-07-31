@@ -5,9 +5,7 @@ import torchvision
 import torchvision.transforms as transforms
 import time
 
-# ======================
-# CONFIG
-# ======================
+
 BATCH_SIZE = 64
 NUM_WORKERS = 2
 PIN_MEMORY = True
@@ -17,9 +15,7 @@ device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 print("Using device:", device)
 
-# ======================
-# DATASET
-# ======================
+
 transform = transforms.Compose([
     transforms.Resize((128, 128)),   # BIG increase in work
     transforms.RandomRotation(45),
@@ -75,9 +71,7 @@ model = SimpleCNN().to(device)
 criterion = nn.CrossEntropyLoss()
 optimizer = optim.Adam(model.parameters(), lr=0.001)
 
-# ======================
-# TRAINING LOOP
-# ======================
+
 for epoch in range(EPOCHS):
     print(f"\nEpoch {epoch+1}/{EPOCHS}")
     
@@ -88,9 +82,7 @@ for epoch in range(EPOCHS):
     for i, (inputs, labels) in enumerate(train_loader):
         batch_start = time.time()
 
-        # ======================
-        # DATA → GPU
-        # ======================
+     =
         data_ready = time.time()
 
         inputs = inputs.to(device, non_blocking=True)
@@ -98,9 +90,7 @@ for epoch in range(EPOCHS):
 
         data_done = time.time()
 
-        # ======================
-        # COMPUTE
-        # ======================
+     
         outputs = model(inputs)
         loss = criterion(outputs, labels)
 
@@ -110,9 +100,7 @@ for epoch in range(EPOCHS):
 
         compute_done = time.time()
 
-        # ======================
-        # TIMING
-        # ======================
+     
         data_time = data_done - data_ready
         compute_time = compute_done - data_done
         batch_time = compute_done - batch_start

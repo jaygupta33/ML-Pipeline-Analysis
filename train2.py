@@ -5,12 +5,10 @@ import torch.optim as optim
 import torchvision
 import torchvision.transforms as transforms
 
-# ======================
-# CONFIG & HYPERPARAMETERS
-# ======================
+
 BATCH_SIZE = 64
-NUM_WORKERS = 4  # Set > 0 so background CPU threads handle data transforms
-PIN_MEMORY = True  # Accelerates CPU-to-GPU memory copies when num_workers > 0
+NUM_WORKERS = 4
+PIN_MEMORY = True
 EPOCHS = 2
 LR = 0.001
 
@@ -21,10 +19,7 @@ device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 print(f"Using device: {device}")
 
 
-# ======================
-# DATASET & AUGMENTATION
-# ======================
-# Heavy CPU-side transformations to simulate realistic pipeline load
+
 transform = transforms.Compose(
     [
         transforms.Resize((128, 128)),
@@ -49,9 +44,7 @@ train_loader = torch.utils.data.DataLoader(
 )
 
 
-# ======================
-# MODEL DEFINITION
-# ======================
+
 class SimpleCNN(nn.Module):
 
     def __init__(self):
@@ -82,9 +75,6 @@ criterion = nn.CrossEntropyLoss()
 optimizer = optim.Adam(model.parameters(), lr=LR)
 
 
-# ======================
-# ACCURATE CUDA TIMING BENCHMARK
-# ======================
 def run_benchmark():
     print("\n--- Starting Manual Benchmark Loop ---")
 
@@ -177,9 +167,6 @@ def run_benchmark():
         print(f"Avg GPU Compute Time:  {(total_compute_time / num_batches)*1000:.2f}ms")
 
 
-# ======================
-# OPTIONAL: TORCH PROFILER LOOP
-# ======================
 def run_torch_profiler():
     print("\n--- Running PyTorch Profiler (3 Warmup, 5 Active Steps) ---")
 
@@ -206,17 +193,15 @@ def run_torch_profiler():
             loss.backward()
             optimizer.step()
 
-            prof.step()  # Step signal to profiler scheduler
-            if i >= 10:  # Exit early once profiler trace is captured
+            prof.step() 
+            if i >= 10:
                 break
 
     print("Profiler trace saved to `./log/profiler`.")
     print("View with: tensorboard --logdir=./log/profiler")
 
 
-# ======================
-# ENTRY POINT
-# ======================
+
 if __name__ == "__main__":
     if USE_TORCH_PROFILER:
         run_torch_profiler()
