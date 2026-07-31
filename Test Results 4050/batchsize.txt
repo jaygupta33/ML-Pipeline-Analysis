@@ -1,0 +1,52 @@
+NUM_WORKERS = 0
+PIN_MEMORY = True
+EPOCHS = 2
+
+Epoch 1/2
+
+Batch 0:Data 0.0001s | Compute 0.2784s | Total 0.2785s
+Batch 100:Data 0.0001s | Compute 0.0011s | Total 0.0012s
+Batch 200:Data 0.0001s | Compute 0.0010s | Total 0.0011s
+Batch 300:Data 0.0001s | Compute 0.0011s | Total 0.0012s
+Batch 400:Data 0.0001s | Compute 0.0011s | Total 0.0012s
+Batch 500:Data 0.0001s | Compute 0.0012s | Total 0.0013s
+Batch 600:Data 0.0001s | Compute 0.0013s | Total 0.0014s
+Batch 700:Data 0.0001s | Compute 0.0011s | Total 0.0012s
+Batch 800:Data 0.0001s | Compute 0.0012s | Total 0.0013s
+Batch 900:Data 0.0001s | Compute 0.0011s | Total 0.0012s
+Batch 1000:Data 0.0001s | Compute 0.0012s | Total 0.0013s
+Batch 1100:Data 0.0001s | Compute 0.0011s | Total 0.0012s
+Batch 1200:Data 0.0001s | Compute 0.0011s | Total 0.0012s
+Batch 1300:Data 0.0001s | Compute 0.0012s | Total 0.0013s
+Batch 1400:Data 0.0001s | Compute 0.0012s | Total 0.0013s
+Batch 1500:Data 0.0001s | Compute 0.0011s | Total 0.0012s
+
+Epoch Summary
+
+Avg Data Time    : 0.0001s
+Avg Compute Time: 0.0013s
+Avg Total Time  : 0.0014s
+
+Epoch 2/2
+
+Batch 0:Data 0.0001s | Compute 0.0016s | Total 0.0017s
+Batch 100:Data 0.0001s | Compute 0.0011s | Total 0.0012s
+Batch 200:Data 0.0001s | Compute 0.0011s | Total 0.0012s
+Batch 300:Data 0.0001s | Compute 0.0011s | Total 0.0012s
+Batch 400:Data 0.0001s | Compute 0.0012s | Total 0.0013s
+Batch 500:Data 0.0001s | Compute 0.0012s | Total 0.0013s
+Batch 600:Data 0.0001s | Compute 0.0011s | Total 0.0012s
+Batch 700:Data 0.0001s | Compute 0.0012s | Total 0.0013s
+Batch 800:Data 0.0001s | Compute 0.0011s | Total 0.0012s
+Batch 900:Data 0.0001s | Compute 0.0011s | Total 0.0012s
+Batch 1000:Data 0.0001s | Compute 0.0011s | Total 0.0012s
+Batch 1100:Data 0.0001s | Compute 0.0014s | Total 0.0015s
+Batch 1200:Data 0.0001s | Compute 0.0012s | Total 0.0013s
+Batch 1300:Data 0.0001s | Compute 0.0011s | Total 0.0012s
+Batch 1400:Data 0.0001s | Compute 0.0012s | Total 0.0013s
+Batch 1500:Data 0.0001s | Compute 0.0012s | Total 0.0013s
+Epoch Summary
+
+Avg Data Time    : 0.0001s
+Avg Compute Time: 0.0012s
+Avg Total Time  : 0.0013s
