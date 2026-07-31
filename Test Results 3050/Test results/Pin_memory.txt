@@ -1,46 +1,46 @@
 #Pin_memory=true
 
 Epoch 1/2
-Batch 0: Data 0.0002s | Compute 0.2232s | Total 0.2234s
-Batch 100: Data 0.0001s | Compute 0.0017s | Total 0.0018s
-Batch 200: Data 0.0001s | Compute 0.0023s | Total 0.0024s
-Batch 300: Data 0.0001s | Compute 0.0019s | Total 0.0019s
-Batch 400: Data 0.0001s | Compute 0.0018s | Total 0.0018s
-Batch 500: Data 0.0001s | Compute 0.0017s | Total 0.0017s
-Batch 600: Data 0.0001s | Compute 0.0017s | Total 0.0018s
-Batch 700: Data 0.0001s | Compute 0.0018s | Total 0.0019s
+Batch 0: Data 0.0020s | Compute 2.2320s | Total 2.2340s
+Batch 100: Data 0.0010s | Compute 0.0170s | Total 0.0180s
+Batch 200: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+Batch 300: Data 0.0010s | Compute 0.0190s | Total 0.0190s
+Batch 400: Data 0.0010s | Compute 0.0180s | Total 0.0180s
+Batch 500: Data 0.0010s | Compute 0.0170s | Total 0.0170s
+Batch 600: Data 0.0010s | Compute 0.0170s | Total 0.0180s
+Batch 700: Data 0.0010s | Compute 0.0180s | Total 0.0190s
 
 Epoch Summary:
-Avg Data Time: 0.0001s
-Avg Compute Time: 0.0022s
-Avg Total Time: 0.0022s
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0220s
+Avg Total Time: 0.0220s
 
 Epoch 2/2
-Batch 0: Data 0.0001s | Compute 0.0018s | Total 0.0019s
-Batch 100: Data 0.0001s | Compute 0.0020s | Total 0.0020s
-Batch 200: Data 0.0001s | Compute 0.0017s | Total 0.0018s
-Batch 300: Data 0.0001s | Compute 0.0018s | Total 0.0018s
-Batch 400: Data 0.0001s | Compute 0.0022s | Total 0.0023s
-Batch 500: Data 0.0001s | Compute 0.0018s | Total 0.0019s
-Batch 600: Data 0.0001s | Compute 0.0020s | Total 0.0021s
-Batch 700: Data 0.0001s | Compute 0.0017s | Total 0.0017s
+Batch 0: Data 0.0010s | Compute 0.0180s | Total 0.0190s
+Batch 100: Data 0.0010s | Compute 0.0200s | Total 0.0200s
+Batch 200: Data 0.0010s | Compute 0.0170s | Total 0.0180s
+Batch 300: Data 0.0010s | Compute 0.0180s | Total 0.0180s
+Batch 400: Data 0.0010s | Compute 0.0220s | Total 0.0230s
+Batch 500: Data 0.0010s | Compute 0.0180s | Total 0.0190s
+Batch 600: Data 0.0010s | Compute 0.0200s | Total 0.0210s
+Batch 700: Data 0.0010s | Compute 0.0170s | Total 0.0170s
 
 Epoch Summary:
-Avg Data Time: 0.0001s
-Avg Compute Time: 0.0019s
-Avg Total Time: 0.0019s
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0190s
+Avg Total Time: 0.0190s
 
 ->GPU Utilization
 
 +-----------------------------------------------------------------------------------------+
-| NVIDIA-SMI 580.82.09              Driver Version: 580.82.09      CUDA Version: 13.0     |
+| NVIDIA-SMI 580.82.09             Driver Version: 580.82.09      CUDA Version: 13.0     |
 +-----------------------------------------+------------------------+----------------------+
 | GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
-| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+| Fan  Temp   Perf          Pwr:Usage/Cap |            Memory-Usage | GPU-Util  Compute M. |
 |                                         |                        |               MIG M. |
 |=========================================+========================+======================|
 |   0  NVIDIA GeForce GTX 1650        Off |   00000000:01:00.0 Off |                  N/A |
-| N/A   76C    P0             48W /   58W |    1112MiB /   4096MiB |     62%      Default |
+| N/A   76C    P0              48W /   58W |    1112MiB /   4096MiB |     62%      Default |
 |                                         |                        |                  N/A |
 +-----------------------------------------+------------------------+----------------------+
 
@@ -49,52 +49,52 @@ Avg Total Time: 0.0019s
 |  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
 |        ID   ID                                                               Usage      |
 |=========================================================================================|
-|    0   N/A  N/A           11585      C   python                                 1108MiB |
+|    0   N/A  N/A            11585      C   python                                 1108MiB |
 +-----------------------------------------------------------------------------------------+
 Tue Apr 28 17:33:38 2026
 +-----------------------------------------------------------------------------------------+
-| NVIDIA-SMI 580.82.09              Driver Version: 580.82.09      CUDA Version: 13.0     |
+| NVIDIA-SMI 580.82.09             Driver Version: 580.82.09      CUDA Version: 13.0     |
 +-----------------------------------------+------------------------+----------------------+
 | GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
-| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+| Fan  Temp   Perf          Pwr:Usage/Cap |            Memory-Usage | GPU-Util  Compute M. |
 |                                         |                        |               MIG M. |
 |=========================================+========================+======================|
 |   0  NVIDIA GeForce GTX 1650        Off |   00000000:01:00.0 Off |                  N/A |
-| N/A   76C    P0             47W /   58W |    1112MiB /   4096MiB |     57%      Default |
+| N/A   76C    P0              47W /   58W |    1112MiB /   4096MiB |     57%      Default |
 |                                         |                        |                  N/A |
 +-----------------------------------------+------------------------+----------------------+
 
 #Pin_memory=false
 
 Epoch 1/2
-Batch 0: Data 0.0022s | Compute 0.2087s | Total 0.2109s
-Batch 100: Data 0.0019s | Compute 0.0019s | Total 0.0039s
-Batch 200: Data 0.0020s | Compute 0.0017s | Total 0.0037s
-Batch 300: Data 0.0020s | Compute 0.0018s | Total 0.0038s
-Batch 400: Data 0.0019s | Compute 0.0018s | Total 0.0037s
-Batch 500: Data 0.0019s | Compute 0.0018s | Total 0.0037s
-Batch 600: Data 0.0020s | Compute 0.0022s | Total 0.0042s
-Batch 700: Data 0.0020s | Compute 0.0020s | Total 0.0040s
+Batch 0: Data 0.0220s | Compute 2.0870s | Total 2.1090s
+Batch 100: Data 0.0190s | Compute 0.0190s | Total 0.0390s
+Batch 200: Data 0.0200s | Compute 0.0170s | Total 0.0370s
+Batch 300: Data 0.0200s | Compute 0.0180s | Total 0.0380s
+Batch 400: Data 0.0190s | Compute 0.0180s | Total 0.0370s
+Batch 500: Data 0.0190s | Compute 0.0180s | Total 0.0370s
+Batch 600: Data 0.0200s | Compute 0.0220s | Total 0.0420s
+Batch 700: Data 0.0200s | Compute 0.0200s | Total 0.0400s
 
 Epoch Summary:
-Avg Data Time: 0.0020s
-Avg Compute Time: 0.0021s
-Avg Total Time: 0.0041s
+Avg Data Time: 0.0200s
+Avg Compute Time: 0.0210s
+Avg Total Time: 0.0410s
 
 Epoch 2/2
-Batch 0: Data 0.0020s | Compute 0.0019s | Total 0.0039s
-Batch 100: Data 0.0020s | Compute 0.0017s | Total 0.0037s
-Batch 200: Data 0.0020s | Compute 0.0018s | Total 0.0037s
-Batch 300: Data 0.0019s | Compute 0.0019s | Total 0.0038s
-Batch 400: Data 0.0019s | Compute 0.0017s | Total 0.0037s
-Batch 500: Data 0.0019s | Compute 0.0018s | Total 0.0037s
-Batch 600: Data 0.0019s | Compute 0.0017s | Total 0.0037s
-Batch 700: Data 0.0021s | Compute 0.0023s | Total 0.0044s
+Batch 0: Data 0.0200s | Compute 0.0190s | Total 0.0390s
+Batch 100: Data 0.0200s | Compute 0.0170s | Total 0.0370s
+Batch 200: Data 0.0200s | Compute 0.0180s | Total 0.0370s
+Batch 300: Data 0.0190s | Compute 0.0190s | Total 0.0380s
+Batch 400: Data 0.0190s | Compute 0.0170s | Total 0.0370s
+Batch 500: Data 0.0190s | Compute 0.0180s | Total 0.0370s
+Batch 600: Data 0.0190s | Compute 0.0170s | Total 0.0370s
+Batch 700: Data 0.0210s | Compute 0.0230s | Total 0.0440s
 
 Epoch Summary:
-Avg Data Time: 0.0020s
-Avg Compute Time: 0.0018s
-Avg Total Time: 0.0038s
+Avg Data Time: 0.0200s
+Avg Compute Time: 0.0180s
+Avg Total Time: 0.0380s
 
 ->GPU Utilization
 
@@ -103,18 +103,18 @@ Avg Total Time: 0.0038s
 |  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
 |        ID   ID                                                               Usage      |
 |=========================================================================================|
-|    0   N/A  N/A           11998      C   python                                 1108MiB |
+|    0   N/A  N/A            11998      C   python                                 1108MiB |
 +-----------------------------------------------------------------------------------------+
 Tue Apr 28 17:37:50 2026
 +-----------------------------------------------------------------------------------------+
-| NVIDIA-SMI 580.82.09              Driver Version: 580.82.09      CUDA Version: 13.0     |
+| NVIDIA-SMI 580.82.09             Driver Version: 580.82.09      CUDA Version: 13.0     |
 +-----------------------------------------+------------------------+----------------------+
 | GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
-| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+| Fan  Temp   Perf          Pwr:Usage/Cap |            Memory-Usage | GPU-Util  Compute M. |
 |                                         |                        |               MIG M. |
 |=========================================+========================+======================|
 |   0  NVIDIA GeForce GTX 1650        Off |   00000000:01:00.0 Off |                  N/A |
-| N/A   76C    P0             42W /   58W |    1112MiB /   4096MiB |     64%      Default |
+| N/A   76C    P0              42W /   58W |    1112MiB /   4096MiB |     64%      Default |
 |                                         |                        |                  N/A |
 +-----------------------------------------+------------------------+----------------------+
 
@@ -123,18 +123,18 @@ Tue Apr 28 17:37:50 2026
 |  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
 |        ID   ID                                                               Usage      |
 |=========================================================================================|
-|    0   N/A  N/A           11998      C   python                                 1108MiB |
+|    0   N/A  N/A            11998      C   python                                 1108MiB |
 +-----------------------------------------------------------------------------------------+
 Tue Apr 28 17:37:51 2026
 +-----------------------------------------------------------------------------------------+
-| NVIDIA-SMI 580.82.09              Driver Version: 580.82.09      CUDA Version: 13.0     |
+| NVIDIA-SMI 580.82.09             Driver Version: 580.82.09      CUDA Version: 13.0     |
 +-----------------------------------------+------------------------+----------------------+
 | GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
-| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+| Fan  Temp   Perf          Pwr:Usage/Cap |            Memory-Usage | GPU-Util  Compute M. |
 |                                         |                        |               MIG M. |
 |=========================================+========================+======================|
 |   0  NVIDIA GeForce GTX 1650        Off |   00000000:01:00.0 Off |                  N/A |
-| N/A   76C    P0             40W /   58W |    1112MiB /   4096MiB |     67%      Default |
+| N/A   76C    P0              40W /   58W |    1112MiB /   4096MiB |     67%      Default |
 |                                         |                        |                  N/A |
 +-----------------------------------------+------------------------+----------------------+
 
@@ -143,5 +143,5 @@ Tue Apr 28 17:37:51 2026
 |  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
 |        ID   ID                                                               Usage      |
 |=========================================================================================|
-|    0   N/A  N/A           11998      C   python                                 1108MiB |
+|    0   N/A  N/A            11998      C   python                                 1108MiB |
 +-----------------------------------------------------------------------------------------+

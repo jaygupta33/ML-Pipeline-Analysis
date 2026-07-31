@@ -1,0 +1,105 @@
+NUM_WORKERS = 0
+PIN_MEMORY = True
+EPOCHS = 2
+
+#Batch_Size=32
+
+Epoch 1/2
+Batch 0: Data 0.0020s | Compute 6.9720s | Total 6.9740s
+Batch 100: Data 0.0010s | Compute 0.0210s | Total 0.0210s
+Batch 200: Data 0.0010s | Compute 0.0210s | Total 0.0220s
+Batch 300: Data 0.0010s | Compute 0.0210s | Total 0.0220s
+Batch 400: Data 0.0010s | Compute 0.0220s | Total 0.0230s
+Batch 500: Data 0.0010s | Compute 0.0240s | Total 0.0250s
+Batch 600: Data 0.0010s | Compute 0.0290s | Total 0.0300s
+Batch 700: Data 0.0010s | Compute 0.0220s | Total 0.0230s
+Batch 800: Data 0.0010s | Compute 0.0270s | Total 0.0270s
+Batch 900: Data 0.0010s | Compute 0.0220s | Total 0.0220s
+Batch 1000: Data 0.0010s | Compute 0.0240s | Total 0.0250s
+Batch 1100: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+Batch 1200: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+Batch 1300: Data 0.0010s | Compute 0.0260s | Total 0.0270s
+Batch 1400: Data 0.0010s | Compute 0.0260s | Total 0.0270s
+Batch 1500: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0310s
+Avg Total Time: 0.0320s
+
+Epoch 2/2
+Batch 0: Data 0.0010s | Compute 0.0380s | Total 0.0390s
+Batch 100: Data 0.0010s | Compute 0.0240s | Total 0.0250s
+Batch 200: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+Batch 300: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+Batch 400: Data 0.0010s | Compute 0.0280s | Total 0.0290s
+Batch 500: Data 0.0010s | Compute 0.0260s | Total 0.0270s
+Batch 600: Data 0.0010s | Compute 0.0230s | Total 0.0230s
+Batch 700: Data 0.0010s | Compute 0.0250s | Total 0.0260s
+Batch 800: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+Batch 900: Data 0.0010s | Compute 0.0220s | Total 0.0230s
+Batch 1000: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+Batch 1100: Data 0.0010s | Compute 0.0340s | Total 0.0350s
+Batch 1200: Data 0.0010s | Compute 0.0270s | Total 0.0280s
+Batch 1300: Data 0.0010s | Compute 0.0240s | Total 0.0250s
+Batch 1400: Data 0.0010s | Compute 0.0280s | Total 0.0290s
+Batch 1500: Data 0.0010s | Compute 0.0280s | Total 0.0290s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0260s
+Avg Total Time: 0.0260s
+
+#Batch_Size = 64
+Epoch 1/2
+Batch 0: Data 0.0020s | Compute 2.0340s | Total 2.0360s
+Batch 100: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+Batch 200: Data 0.0010s | Compute 0.0250s | Total 0.0260s
+Batch 300: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+Batch 400: Data 0.0010s | Compute 0.0240s | Total 0.0250s
+Batch 500: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+Batch 600: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+Batch 700: Data 0.0010s | Compute 0.0230s | Total 0.0230s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0270s
+Avg Total Time: 0.0280s
+
+Epoch 2/2
+Batch 0: Data 0.0010s | Compute 0.0270s | Total 0.0280s
+Batch 100: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+Batch 200: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+Batch 300: Data 0.0010s | Compute 0.0210s | Total 0.0220s
+Batch 400: Data 0.0010s | Compute 0.0220s | Total 0.0230s
+Batch 500: Data 0.0010s | Compute 0.0260s | Total 0.0260s
+Batch 600: Data 0.0010s | Compute 0.0220s | Total 0.0230s
+Batch 700: Data 0.0010s | Compute 0.0220s | Total 0.0220s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0240s
+Avg Total Time: 0.0240s
+
+#Batch_Size=128
+Epoch 1/2
+Batch 0: Data 0.0020s | Compute 2.4240s | Total 2.4260s
+Batch 100: Data 0.0010s | Compute 0.0280s | Total 0.0290s
+Batch 200: Data 0.0010s | Compute 0.0240s | Total 0.0250s
+Batch 300: Data 0.0010s | Compute 0.0230s | Total 0.0230s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0330s
+Avg Total Time: 0.0340s
+
+Epoch 2/2
+Batch 0: Data 0.0010s | Compute 0.0240s | Total 0.0240s
+Batch 100: Data 0.0010s | Compute 0.0260s | Total 0.0260s
+Batch 200: Data 0.0010s | Compute 0.0210s | Total 0.0220s
+Batch 300: Data 0.0010s | Compute 0.0210s | Total 0.0220s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0250s
+Avg Total Time: 0.0260s

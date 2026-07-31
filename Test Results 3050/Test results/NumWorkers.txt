@@ -1,0 +1,149 @@
+#Num_Workers=0
+
+Epoch 1/2
+Batch 0: Data 0.0010s | Compute 1.8090s | Total 1.8100s
+Batch 100: Data 0.0010s | Compute 0.0200s | Total 0.0210s
+Batch 200: Data 0.0010s | Compute 0.0200s | Total 0.0210s
+Batch 300: Data 0.0000s | Compute 0.0190s | Total 0.0200s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0240s
+Avg Total Time: 0.0250s
+
+Epoch 2/2
+Batch 0: Data 0.0010s | Compute 0.0250s | Total 0.0260s
+Batch 100: Data 0.0010s | Compute 0.0220s | Total 0.0230s
+Batch 200: Data 0.0000s | Compute 0.0190s | Total 0.0200s
+Batch 300: Data 0.0000s | Compute 0.0220s | Total 0.0220s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0210s
+Avg Total Time: 0.0210s
+
+#Num_Workers=2
+
+Epoch 1/2
+Batch 0: Data 0.0020s | Compute 5.6740s | Total 5.6760s
+Batch 100: Data 0.0010s | Compute 0.0270s | Total 0.0280s
+Batch 200: Data 0.0010s | Compute 0.0320s | Total 0.0330s
+Batch 300: Data 0.0010s | Compute 0.0260s | Total 0.0260s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0400s
+Avg Total Time: 0.0410s
+
+Epoch 2/2
+Batch 0: Data 0.0010s | Compute 0.0490s | Total 0.0500s
+Batch 100: Data 0.0010s | Compute 0.0190s | Total 0.0200s
+Batch 200: Data 0.0010s | Compute 0.0210s | Total 0.0220s
+Batch 300: Data 0.0010s | Compute 0.0320s | Total 0.0330s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0270s
+Avg Total Time: 0.0280s
+
+
+#Num_Workers=4
+
+Epoch 1/2
+Batch 0: Data 0.0020s | Compute 2.6220s | Total 2.6240s
+Batch 100: Data 0.0010s | Compute 0.0520s | Total 0.0530s
+Batch 200: Data 0.0010s | Compute 0.0540s | Total 0.0540s
+Batch 300: Data 0.0010s | Compute 0.0530s | Total 0.0540s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0570s
+Avg Total Time: 0.0580s
+
+Epoch 2/2
+Batch 0: Data 0.0020s | Compute 0.0590s | Total 0.0610s
+Batch 100: Data 0.0010s | Compute 0.0520s | Total 0.0530s
+Batch 200: Data 0.0010s | Compute 0.0530s | Total 0.0540s
+Batch 300: Data 0.0010s | Compute 0.0540s | Total 0.0550s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0490s
+Avg Total Time: 0.0500s
+
+
+#Adding Extra Workload using data Augmentation
+
+#num_workers=0
+
+Epoch 1/2
+Batch 0: Data 0.0010s | Compute 2.2460s | Total 2.2470s
+Batch 100: Data 0.0010s | Compute 0.0220s | Total 0.0220s
+Batch 200: Data 0.0010s | Compute 0.0190s | Total 0.0200s
+Batch 300: Data 0.0000s | Compute 0.0170s | Total 0.0180s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0250s
+Avg Total Time: 0.0260s
+
+Epoch 2/2
+Batch 0: Data 0.0010s | Compute 0.0250s | Total 0.0250s
+Batch 100: Data 0.0010s | Compute 0.0180s | Total 0.0180s
+Batch 200: Data 0.0010s | Compute 0.0170s | Total 0.0180s
+Batch 300: Data 0.0010s | Compute 0.0210s | Total 0.0210s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0200s
+Avg Total Time: 0.0210s
+
+
+#num_workers=2
+
+Epoch 1/2
+Batch 0: Data 0.0030s | Compute 2.7360s | Total 2.7380s
+Batch 100: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+Batch 200: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+Batch 300: Data 0.0010s | Compute 0.0230s | Total 0.0240s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0290s
+Avg Total Time: 0.0300s
+
+Epoch 2/2
+Batch 0: Data 0.0020s | Compute 0.0550s | Total 0.0580s
+Batch 100: Data 0.0010s | Compute 0.0240s | Total 0.0250s
+Batch 200: Data 0.0010s | Compute 0.0270s | Total 0.0280s
+Batch 300: Data 0.0010s | Compute 0.0180s | Total 0.0180s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0240s
+Avg Total Time: 0.0250s
+
+
+#num_workers=4
+
+Epoch 1/2
+Batch 0: Data 0.0030s | Compute 2.6710s | Total 2.6740s
+Batch 100: Data 0.0010s | Compute 0.0360s | Total 0.0370s
+Batch 200: Data 0.0010s | Compute 0.0170s | Total 0.0180s
+Batch 300: Data 0.0010s | Compute 0.0340s | Total 0.0350s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0350s
+Avg Total Time: 0.0360s
+
+Epoch 2/2
+Batch 0: Data 0.0020s | Compute 0.0460s | Total 0.0480s
+Batch 100: Data 0.0010s | Compute 0.0280s | Total 0.0290s
+Batch 200: Data 0.0010s | Compute 0.0210s | Total 0.0210s
+Batch 300: Data 0.0010s | Compute 0.0290s | Total 0.0300s
+
+Epoch Summary:
+Avg Data Time: 0.0010s
+Avg Compute Time: 0.0260s
+Avg Total Time: 0.0270s
